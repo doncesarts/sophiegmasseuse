@@ -315,7 +315,7 @@ const fr: Translations = {
   },
   footer: {
     description:
-      "Cabinet de massage indépendant à Zurich, uniquement sur rendez-vous.",
+      "Cabinet de massage indépendant à Zurich, uniquement sur rendez-vous, les mercredis et jeudis.",
     navTitle: "Explorer",
     contactTitle: "Contact",
     followTitle: "Suivre",

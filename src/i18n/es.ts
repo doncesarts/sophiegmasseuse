@@ -282,7 +282,7 @@ const es: Translations = {
       {
         question: "¿Dónde tienen lugar las sesiones?",
         answer:
-          "Las sesiones se realizan en el centro comunitario Glattwiesen, en Schwamendingen, distrito 11 de Zúrich. El espacio se comparte con emprendedoras maravillosasque ofrecen asesoría independiente, masajes y terapias alternativas.",
+          "Las sesiones se realizan en el centro comunitario Glattwiesen, en Schwamendingen, distrito 11 de Zúrich. El espacio se comparte con emprendedoras maravillosas que ofrecen asesoría independiente, masajes y terapias alternativas.",
       },
     ],
   },
@@ -321,7 +321,7 @@ const es: Translations = {
   },
   footer: {
     description:
-      "Espacio independiente de masajes de bienestar en Zúrich, solo con cita previa.",
+      "Espacio independiente de masajes de bienestar en Zúrich, solo con cita previa, los miércoles y jueves.",
     navTitle: "Explora",
     contactTitle: "Contacto",
     followTitle: "Sígueme",

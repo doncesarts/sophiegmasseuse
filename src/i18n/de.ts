@@ -318,7 +318,7 @@ const de: Translations = {
   },
   footer: {
     description:
-      "Eigenständige Wellness-Massagepraxis in Zürich nur nach Vereinbarung.",
+      "Eigenständige Wellness-Massagepraxis in Zürich nur nach Vereinbarung am Mittwoch und Donnerstag.",
     navTitle: "Entdecken",
     contactTitle: "Kontakt",
     followTitle: "Folgen",

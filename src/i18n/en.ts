@@ -315,7 +315,7 @@ const en: Translations = {
   },
   footer: {
     description:
-      "Independent wellness massage practice in Zurich, by appointment only.",
+      "Independent wellness massage practice in Zurich, by appointment only, on Wednesdays and Thursdays.",
     navTitle: "Explore",
     contactTitle: "Contact",
     followTitle: "Follow",
