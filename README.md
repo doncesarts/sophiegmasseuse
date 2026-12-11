@@ -54,24 +54,21 @@ src/
 
 ## Deploying to Cloudflare Pages
 
-This static site is deployed automatically by the GitHub Actions workflow at
-[`.github/workflows/deploy-cloudflare-pages.yml`](./.github/workflows/deploy-cloudflare-pages.yml).
-Every push to the `main` branch runs the Astro checks, builds `dist/`, and
-uploads it to the Cloudflare Pages project named `YOUR-SITE`. The workflow
-can also be run manually from the **Actions** tab in GitHub.
+The project is configured for Cloudflare Workers Static Assets in
+[`wrangler.jsonc`](./wrangler.jsonc). Its build command is `npm run build`,
+its deploy command is `npx wrangler deploy`, and the assets directory is `dist`.
 
-Before the first deployment:
+To deploy manually:
 
-1. In Cloudflare, create a Pages project named `YOUR-SITE`. Do not connect
-   it to GitHub; GitHub Actions performs deployments directly.
-2. Create a Cloudflare API token with **Account > Cloudflare Pages > Edit**
-   permission.
-3. In the GitHub repository, add these **Actions secrets**:
-   - `CLOUDFLARE_API_TOKEN`: the Cloudflare API token.
-   - `CLOUDFLARE_ACCOUNT_ID`: the account ID from the Cloudflare dashboard.
-4. After the first successful deployment, set the real `pages.dev` or custom
-   domain URL as `site` in [`astro.config.mjs`](./astro.config.mjs). This keeps
-   the sitemap URLs correct.
+```bash
+npm run deploy
+```
+
+The GitHub Actions workflow at
+[`.github/workflows/deploy-cloudflare-pages.yml`](./.github/workflows/deploy-cloudflare-pages.yml)
+is currently disabled. The repository also contains the legacy Pages deploy
+command `npm run deploy:pages`, but it requires an existing Pages project named
+`sophiegmasseuse` and the corresponding Cloudflare credentials.
 
 Cloudflare Pages hosting and its `pages.dev` address are free. A custom domain
 must be registered separately, which typically has an annual cost.

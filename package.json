@@ -1,5 +1,5 @@
 {
-  "name": "maison-serein",
+  "name": "sophiegmasseuse",
   "description": "Multilingual marketing website for an independent massage therapist, built with Astro, Tailwind CSS and DaisyUI.",
   "type": "module",
   "version": "0.1.0",
@@ -12,6 +12,8 @@
     "build": "astro build",
     "preview": "astro preview",
     "check": "astro check",
+    "deploy": "npm run build && wrangler deploy",
+    "deploy:pages": "npm run build && wrangler pages deploy dist --project-name=sophiegmasseuse --branch=main",
     "format": "prettier --write .",
     "astro": "astro"
   },
@@ -27,6 +29,7 @@
   "devDependencies": {
     "@astrojs/check": "^0.9.4",
     "daisyui": "^5.5.23",
-    "typescript": "^5.7.3"
+    "typescript": "^5.7.3",
+    "wrangler": "^4.173.1"
   }
 }
