@@ -261,7 +261,7 @@ const fr: Translations = {
       {
         question: "Quelles sont les modes de paiement ?",
         answer:
-          "Les paiements en espèces, via TWINT ou par virement bancaire (Wise, Revolut) sont acceptés immédiatement après la séance. \nLes factures sont émises uniquement sur demande (paiement dû dans les 14 jours). \nUn rappel de paiement sera envoyé au bout de 14 jours pour les paiements en souffrance.",
+          "Les paiements en espèces, via TWINT ou par virement bancaire sont acceptés immédiatement après la séance. \nLes factures sont émises uniquement sur demande (paiement dû dans les 14 jours). \nUn rappel de paiement sera envoyé au bout de 14 jours pour les paiements en souffrance.",
       },
       {
         question: "Quelle est la politique d'annulation ?",

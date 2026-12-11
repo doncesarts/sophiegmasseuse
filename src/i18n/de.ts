@@ -264,7 +264,7 @@ const de: Translations = {
       {
         question: "Welche Zahlungsmöglichkeiten gibt es?",
         answer:
-          "Zahlungen in bar, per TWINT oder per Banküberweisung (Wise, Revolut) werden unmittelbar nach der Sitzung entgegengenommen. \nRechnungen werden nur auf Anfrage ausgestellt (Zahlungsfrist 14 Tage). \nBei ausstehenden Zahlungen wird nach 14 Tagen eine Zahlungserinnerung versandt.",
+          "Zahlungen in bar, per TWINT oder per Banküberweisung werden unmittelbar nach der Sitzung entgegengenommen. \nRechnungen werden nur auf Anfrage ausgestellt (Zahlungsfrist 14 Tage). \nBei ausstehenden Zahlungen wird nach 14 Tagen eine Zahlungserinnerung versandt.",
       },
       {
         question: "Wie lauten die Stornierungsbedingungen?",

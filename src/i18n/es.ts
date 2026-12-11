@@ -267,7 +267,7 @@ const es: Translations = {
       {
         question: "¿Qué formas de pago aceptas?",
         answer:
-          "Se aceptan pagos en efectivo, TWINT o transferencias bancarias (Wise, Revolut) inmediatamente después de la sesión. \nSolo emito facturas si las solicitas (el pago debe realizarse en un plazo de 14 días). \nSi queda algún pago pendiente, te enviaré un recordatorio después de 14 días.",
+          "Se aceptan pagos en efectivo, TWINT o transferencias bancarias inmediatamente después de la sesión. \nSolo emito facturas si las solicitas (el pago debe realizarse en un plazo de 14 días). \nSi queda algún pago pendiente, te enviaré un recordatorio después de 14 días.",
       },
       {
         question: "¿Cuál es la política de cancelación?",

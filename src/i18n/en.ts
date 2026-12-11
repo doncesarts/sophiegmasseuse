@@ -261,7 +261,7 @@ const en: Translations = {
       {
         question: "What are the payment options?",
         answer:
-          "Payments via Cash, TWINT or bank transfers (Wise, Revolut) are accepted immediately after the session. \nInvoices issued on request only (payment due within 14 days). \nA payment reminder will be sent after 14 days for outstanding payments.",
+          "Payments via Cash, TWINT or bank transfers are accepted immediately after the session. \nInvoices issued on request only (payment due within 14 days). \nA payment reminder will be sent after 14 days for outstanding payments.",
       },
       {
         question: "What is the cancellation policy?",
